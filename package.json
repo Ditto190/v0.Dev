@@ -78,7 +78,7 @@
     "@types/react-dom": "^19.0.2",
     "fs-extra": "^11.2.0",
     "shadcn": "^2.1.7",
-    "storybook": "8.5.0-alpha.18",
+    "storybook": "8.6.15",
     "storybook-react-rsbuild": "^0.1.5",
     "tailwindcss-animate": "^1.0.7",
     "typescript": "^5.7.2"
